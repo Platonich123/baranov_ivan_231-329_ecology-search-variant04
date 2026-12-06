@@ -1,0 +1,44 @@
+
+=== verify.py ===
+Базовые проверки: OK {'python': '3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]', 'platform': 'Windows-11-10.0.26300-SP0', 'processor': 'Intel64 Family 6 Model 151 Stepping 2, GenuineIntel', 'libraries': {'requests': '2.32.5', 'numpy': '2.5.4', 'scipy': '1.18.1', 'scikit-learn': '1.9.1', 'nltk': '3.10.4', 'pymorphy3': '2.0.6', 'joblib': '1.6.0'}}
+
+=== task02.py ===
+{'mode': 'form', 'remove': False, 'vocabulary': 9548, 'oov': 0.65, 'P': 0.22105263157894736, 'R': 0.2918546365914787, 'MRR': 0.6491228070175439, 'nDCG': 0.43363397588680713, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+{'mode': 'form', 'remove': True, 'vocabulary': 9522, 'oov': 0.65, 'P': 0.22105263157894736, 'R': 0.2918546365914787, 'MRR': 0.6754385964912281, 'nDCG': 0.4364501231368603, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+{'mode': 'stem', 'remove': False, 'vocabulary': 5264, 'oov': 0.1, 'P': 0.3368421052631579, 'R': 0.4289891395154553, 'MRR': 0.7894736842105263, 'nDCG': 0.570623772611091, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+{'mode': 'stem', 'remove': True, 'vocabulary': 5249, 'oov': 0.1, 'P': 0.35789473684210527, 'R': 0.4553049289891395, 'MRR': 0.7631578947368421, 'nDCG': 0.5793323202836032, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+{'mode': 'lemma', 'remove': False, 'vocabulary': 5447, 'oov': 0.1, 'P': 0.3368421052631579, 'R': 0.4289891395154553, 'MRR': 0.8333333333333334, 'nDCG': 0.5936652557497059, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+{'mode': 'lemma', 'remove': True, 'vocabulary': 5429, 'oov': 0.1, 'P': 0.35789473684210527, 'R': 0.4553049289891395, 'MRR': 0.8070175438596491, 'nDCG': 0.602373803422218, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+
+=== task03.py ===
+Ручных проверок: 24
+Все проверки пройдены: 25 сравнений, 3 обновления
+
+=== task04.py ===
+{'dataset': 'corpus', 'case': 'вода/загрязнение', 'n1': 7, 'n2': 44, 'intersection': 2, 'uint32': 204, 'vb': 51, 'skip_bytes': 36, 'ratio': 2.3448275862068964, 'decode_us': 4.7, 'plain_us': 1.3, 'skip_us': 1.7, 'full_vb_us': 5.9, 'packed_skip_us': 5.2}
+{'dataset': 'corpus', 'case': 'лес/ресурсы', 'n1': 1, 'n2': 6, 'intersection': 0, 'uint32': 28, 'vb': 7, 'skip_bytes': 24, 'ratio': 0.9032258064516129, 'decode_us': 1.3, 'plain_us': 0.6, 'skip_us': 0.7, 'full_vb_us': 1.7, 'packed_skip_us': 2.3}
+{'dataset': 'corpus', 'case': 'отходы/переработка', 'n1': 17, 'n2': 24, 'intersection': 4, 'uint32': 164, 'vb': 41, 'skip_bytes': 24, 'ratio': 2.523076923076923, 'decode_us': 3.9, 'plain_us': 2.5, 'skip_us': 3.1, 'full_vb_us': 6.3, 'packed_skip_us': 8.0}
+{'dataset': 'corpus', 'case': 'воздух/атмосфера', 'n1': 11, 'n2': 1, 'intersection': 0, 'uint32': 48, 'vb': 14, 'skip_bytes': 24, 'ratio': 1.263157894736842, 'decode_us': 1.8, 'plain_us': 0.5, 'skip_us': 0.5, 'full_vb_us': 2.1, 'packed_skip_us': 2.4}
+{'dataset': 'synthetic', 'case': '1000, overlap=0', 'n1': 1000, 'n2': 1000, 'intersection': 0, 'uint32': 8000, 'vb': 2001, 'skip_bytes': 768, 'ratio': 2.88912964969303, 'decode_us': 159.1, 'plain_us': 77.1, 'skip_us': 5.2, 'full_vb_us': 239.5, 'packed_skip_us': 4.2}
+{'dataset': 'synthetic', 'case': '10000, overlap=0.1', 'n1': 10000, 'n2': 10000, 'intersection': 1000, 'uint32': 80000, 'vb': 20001, 'skip_bytes': 7512, 'ratio': 2.907716352269836, 'decode_us': 1507.7, 'plain_us': 782.1, 'skip_us': 124.1, 'full_vb_us': 2304.0, 'packed_skip_us': 647.0}
+{'dataset': 'synthetic', 'case': '100000, overlap=0.1', 'n1': 100000, 'n2': 100000, 'intersection': 10000, 'uint32': 800000, 'vb': 200002, 'skip_bytes': 75000, 'ratio': 2.9090697522199838, 'decode_us': 16550.0, 'plain_us': 8004.1, 'skip_us': 1257.3, 'full_vb_us': 24651.1, 'packed_skip_us': 6752.8}
+{'dataset': 'synthetic', 'case': '100000, overlap=0.5', 'n1': 100000, 'n2': 100000, 'intersection': 50000, 'uint32': 800000, 'vb': 200002, 'skip_bytes': 75000, 'ratio': 2.9090697522199838, 'decode_us': 16501.9, 'plain_us': 8474.3, 'skip_us': 4635.5, 'full_vb_us': 24934.4, 'packed_skip_us': 33198.2}
+{'dataset': 'synthetic', 'case': '100000, overlap=1', 'n1': 100000, 'n2': 100000, 'intersection': 100000, 'uint32': 800000, 'vb': 200000, 'skip_bytes': 75000, 'ratio': 2.909090909090909, 'decode_us': 16398.7, 'plain_us': 9307.2, 'skip_us': 9620.9, 'full_vb_us': 26863.3, 'packed_skip_us': 69719.1}
+{'dataset': 'synthetic', 'case': 'sparse', 'n1': 100000, 'n2': 100, 'intersection': 100, 'uint32': 400400, 'vb': 100199, 'skip_bytes': 37548, 'ratio': 2.90677836903889, 'decode_us': 8424.3, 'plain_us': 7580.4, 'skip_us': 516.7, 'full_vb_us': 16113.6, 'packed_skip_us': 359.7}
+
+=== task05.py ===
+('tfidf', 1.2, 0.75, 0) {'P': 0.31578947368421056, 'R': 0.4139515455304929, 'MRR': 0.7956140350877193, 'nDCG': 0.5260276768204372, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+('tfidf', 1.2, 0.75, 1) {'P': 0.4, 'R': 0.5080200501253133, 'MRR': 0.9298245614035088, 'nDCG': 0.664094069484729, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+('bm25', 2, 1, 0) {'P': 0.4, 'R': 0.5067669172932331, 'MRR': 0.8070175438596491, 'nDCG': 0.6154287656074973, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+('bm25', 2, 1, 1) {'P': 0.45263157894736844, 'R': 0.5638680033416875, 'MRR': 0.9298245614035088, 'nDCG': 0.7207132054339257, 'no_answer': [{'query': 'Гидрологические наблюдения в подлёдном океане Энцелада', 'empty': False}]}
+
+=== task07.py ===
+{'k': 2, 'n': 64, 'mae': 0.009332031451306292, 'j_us': 1765.6, 'signature_us': 161864.0, 'compare_us': 203.0} 1.0
+{'k': 2, 'n': 128, 'mae': 0.00729881522501432, 'j_us': 1217.7, 'signature_us': 357037.6, 'compare_us': 674.2} 0.9523809523809523
+{'k': 3, 'n': 64, 'mae': 0.008851541635847433, 'j_us': 2431.0, 'signature_us': 338680.1, 'compare_us': 398.7} 1.0
+{'k': 3, 'n': 128, 'mae': 0.00583882820994482, 'j_us': 2387.2, 'signature_us': 642980.7, 'compare_us': 714.3} 0.975609756097561
+{'k': 5, 'n': 64, 'mae': 0.011232158079983302, 'j_us': 3169.2, 'signature_us': 180885.6, 'compare_us': 203.2} 1.0
+{'k': 5, 'n': 128, 'mae': 0.009747815558363977, 'j_us': 1645.3, 'signature_us': 323157.6, 'compare_us': 404.7} 1.0
+
+=== task12.py ===
+{'tfidf': 0.08, 'textrank_2': 0.11, 'textrank_4': 0.09000000000000001, 'textrank_8': 0.11} [{'method': 'kmeans', 'k': 3, 'silhouette': 0.04362545752668083}, {'method': 'kmeans', 'k': 4, 'silhouette': 0.05746616728112696}, {'method': 'kmeans', 'k': 5, 'silhouette': 0.05279540224343378}, {'method': 'agglomerative', 'k': 3, 'silhouette': 0.035902962311556035}, {'method': 'agglomerative', 'k': 4, 'silhouette': 0.0491134141996142}, {'method': 'agglomerative', 'k': 5, 'silhouette': 0.047000903365302125}] [('kmeans', 4, 0.9556532869808639), ('agglomerative', 4, 0.6923136409239642)]
